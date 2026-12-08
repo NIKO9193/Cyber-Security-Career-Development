@@ -35,7 +35,7 @@ Open a phase to see the checklist.
 - [ ] Learn networking basics (TCP/IP, DNS, ports)
 - [ ] Start TryHackMe (Pre-Security, then Cyber Defense)
 - [ ] Build the home lab: VirtualBox or VMware, Kali, Windows, Ubuntu
-- [ ] Set up a security-focused LinkedIn
+- [x] Set up a security-focused LinkedIn
 
 </details>
 
