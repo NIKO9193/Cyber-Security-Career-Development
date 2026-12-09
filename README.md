@@ -33,7 +33,7 @@ Open a phase to see the checklist.
 - [x] Google Cybersecurity Certificate, Course 1: Foundations of Cybersecurity
 - [ ] Finish the remaining 7 courses (Linux, SQL, Python, SIEM/IDS tools)
 - [ ] Learn networking basics (TCP/IP, DNS, ports)
-- [ ] Start TryHackMe (Pre-Security, then Cyber Defense)
+- [x] Start TryHackMe (Pre-Security, then Cyber Defense)
 - [ ] Build the home lab: VirtualBox or VMware, Kali, Windows, Ubuntu
 - [x] Set up a security-focused LinkedIn
 
