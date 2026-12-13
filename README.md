@@ -111,7 +111,7 @@ Each project gets its own repo with a write-up.
 | Python log-parsing script | Scripting, automation | Planned |
 | Packet analysis write-up | Wireshark, how attacks look on the wire | Planned |
 
-Also in this repo: [Controls and compliance checklist](<./Controls and compliance checklist.docx>)
+Also in this repo: [Controls and compliance checklist](./controls-and-compliance-checklist.pdf)
 
 ## 🎮 A little more about me
 
