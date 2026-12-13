@@ -34,7 +34,7 @@ Open a phase to see the checklist.
 <summary><b>Phase 1: Foundations (Dec 2026 – Feb 2027)</b></summary>
 
 - [x] Google Cybersecurity Certificate, Course 1: Foundations of Cybersecurity
-- [ ] Course 2: Play It Safe: Manage Security Risks
+- [x] Course 2: Play It Safe: Manage Security Risks
 - [ ] Course 3: Connect and Protect: Networks and Network Security
 - [ ] Course 4: Tools of the Trade: Linux and SQL
 - [ ] Course 5: Assets, Threats, and Vulnerabilities
