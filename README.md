@@ -120,6 +120,6 @@ I've been a gamer and tinkerer for years, and modding is how I got hooked on tec
 ## 📫 Find me around the web
 
 - [LinkedIn](https://www.linkedin.com/in/nickolas-vastardis/)
-- Email: your-email@example.com
+- Email: niko9193@gmail.com
 
 Thanks for stopping by!
