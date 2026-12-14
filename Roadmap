@@ -1,79 +1,193 @@
-# Roadmap
+<div align="center">
 
-My plan to go from self-taught beginner to a first SOC / security analyst role. I update this weekly. Back to the [README](README.md).
+# 🗺️ Roadmap
 
-**Goal:** first SOC / security analyst application by **Feb 2027**, Security+ passed by **Apr 2027**.
+**From self-taught beginner to first SOC / security analyst role**
 
-> **Timeline note:** the home lab write-up and the first project are in Phase 1, so something visible is live before the first applications go out in Feb.
+[← Back to README](README.md)
 
-## Phase 1: Foundations and first proof (Dec 2026 – Feb 2027)
+</div>
 
-**Google Cybersecurity Certificate**
+---
 
-- [x] Course 1: Foundations of Cybersecurity
-- [x] Course 2: Play It Safe: Manage Security Risks
-- [ ] Course 3: Connect and Protect: Networks and Network Security
-- [ ] Course 4: Tools of the Trade: Linux and SQL
-- [ ] Course 5: Assets, Threats, and Vulnerabilities
-- [ ] Course 6: Sound the Alarm: Detection and Response
-- [ ] Course 7: Automate Cybersecurity Tasks with Python
-- [ ] Course 8: Put It to Work: Prepare for Cybersecurity Jobs
+## 🎯 Targets
 
-**Hands-on and skills**
+| Milestone                          | Target       |
+| ---------------------------------- | ------------ |
+| First SOC / security analyst application | **Feb 2027** |
+| CompTIA Security+ passed           | **Apr 2027** |
+
+> [!NOTE]
+> The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out.
+
+## 📌 Phases at a glance
+
+| Phase | Focus                                  | Window                    |
+| :---: | -------------------------------------- | ------------------------- |
+| [1](#-phase-1-foundations-and-first-proof)   | Foundations and first proof            | Dec 2026 – Feb 2027       |
+| [2](#-phase-2-certification-and-more-projects) | Certification and more projects        | Feb – Apr 2027            |
+| [3](#-phase-3-network-and-job-search)   | Network and job search                 | Start now, ramp up Feb 2027 |
+| [4](#-phase-4-level-up)   | Level up                               | After landing a role      |
+
+_Updated weekly. Click a phase below to expand its checklist._
+
+---
+
+## 🧱 Phase 1: Foundations and first proof
+
+**Dec 2026 – Feb 2027**
+
+<details open>
+<summary><b>🎓 Google Cybersecurity Certificate</b> (2 of 8)</summary>
+
+<br>
+
+- [x] **Course 1:** Foundations of Cybersecurity
+- [x] **Course 2:** Play It Safe: Manage Security Risks
+- [ ] **Course 3:** Connect and Protect: Networks and Network Security
+- [ ] **Course 4:** Tools of the Trade: Linux and SQL
+- [ ] **Course 5:** Assets, Threats, and Vulnerabilities
+- [ ] **Course 6:** Sound the Alarm: Detection and Response
+- [ ] **Course 7:** Automate Cybersecurity Tasks with Python
+- [ ] **Course 8:** Put It to Work: Prepare for Cybersecurity Jobs
+
+</details>
+
+<details open>
+<summary><b>🧪 Hands-on and skills</b></summary>
+
+<br>
 
 - [x] Start TryHackMe (Pre-Security)
-- [ ] Finish TryHackMe Pre-Security, then start the SOC Level 1 path
-- [ ] Networking basics: TCP/IP, DNS, DHCP, HTTP/S, common ports, the OSI model
-- [ ] Learn to read packet captures in Wireshark (follow a TCP stream, filter DNS and HTTP)
+- [ ] Finish TryHackMe Pre-Security, then start the **SOC Level 1** path
+- [ ] Networking basics: `TCP/IP`, `DNS`, `DHCP`, `HTTP/S`, common ports, the OSI model
+- [ ] Read packet captures in **Wireshark** (follow a TCP stream, filter DNS and HTTP)
 
-**Portfolio (pulled forward)**
+</details>
 
-- [ ] Build the home lab: VirtualBox, Kali, Windows 11 VM, Ubuntu Server on an isolated network
+<details open>
+<summary><b>📁 Portfolio (pulled forward)</b></summary>
+
+<br>
+
+- [ ] Build the home lab: `VirtualBox`, `Kali`, `Windows 11 VM`, `Ubuntu Server` on an isolated network
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
-- [ ] Packet analysis write-up: capture traffic in Wireshark and write up one attack (port scan or ARP spoofing) and how it appears on the wire
+- [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
 - [ ] Publish the first TryHackMe write-up
 
-**Job-search groundwork**
+</details>
+
+<details open>
+<summary><b>💼 Job-search groundwork</b></summary>
+
+<br>
 
 - [x] Set up a security-focused LinkedIn
 - [ ] Update this repo weekly with what I finished and learned
 
-## Phase 2: Certification and more projects (Feb – Apr 2027)
+</details>
 
-**Certification**
+---
 
-- [ ] Study for CompTIA Security+ (SY0-701) with Professor Messer's free course plus practice exams
-- [ ] Score 85%+ on three different practice exams before booking
-- [ ] Pass Security+
+## 🛡️ Phase 2: Certification and more projects
+
+**Feb – Apr 2027**
+
+<details>
+<summary><b>📜 Certification</b></summary>
+
+<br>
+
+- [ ] Study for **CompTIA Security+ (SY0-701)** with Professor Messer's free course plus practice exams
+- [ ] Score **85%+** on three different practice exams before booking
+- [ ] **Pass Security+**
 - [ ] Splunk Core Certified User
 
-**Projects** (each gets its own repo and a write-up with screenshots)
+</details>
 
-- [ ] Log analysis: forward Windows event logs and Linux auth logs into Security Onion or Splunk, then detect a failed-login brute force from Kali
-- [ ] Vulnerability scan: scan my own lab VMs with Nessus Essentials or OpenVAS, then write a report ranking findings by severity with fixes
-- [ ] Python script: parse a log file and flag suspicious patterns (a game or mod log works as a first dataset)
+<details>
+<summary><b>🔬 Projects</b> (each gets its own repo and a write-up with screenshots)</summary>
 
-**Hands-on practice**
+<br>
 
-- [ ] Complete 10 TryHackMe rooms and write up at least 3
-- [ ] Do 10 LetsDefend or Blue Team Labs Online alert investigations
-- [ ] Learn MITRE ATT&CK basics and tag my write-ups with technique IDs
+| Done | Project              | What I'll build                                                                                         |
+| :--: | -------------------- | ------------------------------------------------------------------------------------------------------- |
+| [ ]  | **Log analysis**     | Forward Windows event logs and Linux auth logs into Security Onion or Splunk, then detect a failed-login brute force from Kali |
+| [ ]  | **Vulnerability scan** | Scan my own lab VMs with Nessus Essentials or OpenVAS, then write a report ranking findings by severity with fixes |
+| [ ]  | **Python script**    | Parse a log file and flag suspicious patterns (a game or mod log works as a first dataset)              |
 
-## Phase 3: Network and job search (start now, ramp up Feb 2027)
+</details>
+
+<details>
+<summary><b>🎯 Hands-on practice</b></summary>
+
+<br>
+
+- [ ] Complete **10** TryHackMe rooms and write up at least **3**
+- [ ] Do **10** LetsDefend or Blue Team Labs Online alert investigations
+- [ ] Learn **MITRE ATT&CK** basics and tag my write-ups with technique IDs
+
+</details>
+
+---
+
+## 🤝 Phase 3: Network and job search
+
+**Start now, ramp up Feb 2027**
+
+<details>
+<summary><b>📝 Application toolkit</b></summary>
+
+<br>
 
 - [ ] Resume built around projects, tools, and certs, with links to the repos
-- [ ] Attend 1 local event a month (OWASP NYC, BSides NYC, NYC security meetups) and talk to 2 people each time
-- [ ] Connect with 5 SOC analysts or recruiters on LinkedIn each week with a short, specific message
-- [ ] Apply to 5 roles a week: SOC Analyst (Tier 1), Security Analyst, IT help desk, junior GRC, and IT support with a security focus
-- [ ] Keep a spreadsheet of applications, contacts, and follow-ups
-- [ ] Prepare 5 interview stories: a troubleshooting problem, a project, a mistake and what I learned, learning something fast, working with others
-- [ ] Practice technical questions: CIA triad, incident response steps, common attacks (phishing, brute force, SQL injection, DDoS), TCP vs UDP, what happens when you visit a website
+- [ ] Spreadsheet of applications, contacts, and follow-ups
+- [ ] Prepare **5 interview stories**: a troubleshooting problem, a project, a mistake and what I learned, learning something fast, working with others
 
-## Phase 4: Level up (after landing a role)
+</details>
 
-- [ ] CompTIA CySA+ (SOC and analyst track)
-- [ ] Microsoft SC-900, then SC-200 if the employer uses Microsoft Defender or Sentinel
-- [ ] Blue Team Level 1 (BTL1) for hands-on SOC skills
-- [ ] Learn one cloud platform's security basics (AWS or Azure)
-- [ ] Long-term: CISSP (about 5 years of experience required)
-- [ ] Optional: OSCP if I move toward offensive security
+<details>
+<summary><b>🔁 Weekly and monthly rhythm</b></summary>
+
+<br>
+
+| Cadence     | Action                                                                                         |
+| ----------- | ---------------------------------------------------------------------------------------------- |
+| Weekly      | Connect with **5** SOC analysts or recruiters on LinkedIn with a short, specific message       |
+| Weekly      | Apply to **5** roles: SOC Analyst (Tier 1), Security Analyst, IT help desk, junior GRC, IT support with a security focus |
+| Monthly     | Attend **1** local event (OWASP NYC, BSides NYC, NYC security meetups) and talk to **2** people |
+
+</details>
+
+<details>
+<summary><b>🧠 Technical interview practice</b></summary>
+
+<br>
+
+- [ ] CIA triad
+- [ ] Incident response steps
+- [ ] Common attacks: phishing, brute force, SQL injection, DDoS
+- [ ] TCP vs UDP
+- [ ] What happens when you visit a website
+
+</details>
+
+---
+
+## 🚀 Phase 4: Level up
+
+**After landing a role**
+
+<details>
+<summary><b>Next certifications and skills</b></summary>
+
+<br>
+
+- [ ] **CompTIA CySA+** (SOC and analyst track)
+- [ ] **Microsoft SC-900**, then SC-200 if the employer uses Defender or Sentinel
+- [ ] **Blue Team Level 1 (BTL1)** for hands-on SOC skills
+- [ ] One cloud platform's security basics (AWS or Azure)
+- [ ] Long-term: **CISSP** (about 5 years of experience required)
+- [ ] Optional: **OSCP** if I move toward offensive security
+
+</details>
