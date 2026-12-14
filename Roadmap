@@ -4,32 +4,45 @@
 
 **From self-taught beginner to first SOC / security analyst role**
 
+![Goal](https://img.shields.io/badge/First_application-Feb_2027-blue)
+![Security+](https://img.shields.io/badge/Security%2B-Apr_2027-orange)
+![Status](https://img.shields.io/badge/Phase_1-in_progress-yellow)
+
 [← Back to README](README.md)
 
 </div>
 
 ---
 
-## 🎯 Targets
-
-| Milestone                          | Target       |
-| ---------------------------------- | ------------ |
-| First SOC / security analyst application | **Feb 2027** |
-| CompTIA Security+ passed           | **Apr 2027** |
-
 > [!NOTE]
-> The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out.
+> The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out. I update this file weekly.
 
-## 📌 Phases at a glance
+> [!TIP]
+> **Up next:** finish Course 3 of the Google certificate, finish TryHackMe Pre-Security, and build the home lab.
 
-| Phase | Focus                                  | Window                    |
-| :---: | -------------------------------------- | ------------------------- |
-| [1](#-phase-1-foundations-and-first-proof)   | Foundations and first proof            | Dec 2026 – Feb 2027       |
-| [2](#-phase-2-certification-and-more-projects) | Certification and more projects        | Feb – Apr 2027            |
-| [3](#-phase-3-network-and-job-search)   | Network and job search                 | Start now, ramp up Feb 2027 |
-| [4](#-phase-4-level-up)   | Level up                               | After landing a role      |
+## 📅 Timeline
 
-_Updated weekly. Click a phase below to expand its checklist._
+```mermaid
+gantt
+    title Path to the first SOC analyst role
+    dateFormat YYYY-MM-DD
+    axisFormat %b %Y
+    section Phases
+    Phase 1 Foundations and first proof :active, p1, 2026-12-01, 2027-02-28
+    Phase 2 Certification and projects  :p2, 2027-02-01, 2027-04-30
+    section Milestones
+    First application                   :milestone, m1, 2027-02-01, 0d
+    Security+ passed                    :milestone, m2, 2027-04-30, 0d
+```
+
+| Phase | Focus                           | Window                      |
+| :---: | ------------------------------- | --------------------------- |
+| [1](#-phase-1-foundations-and-first-proof) | Foundations and first proof     | Dec 2026 – Feb 2027         |
+| [2](#-phase-2-certification-and-more-projects) | Certification and more projects | Feb – Apr 2027              |
+| [3](#-phase-3-network-and-job-search) | Network and job search          | Start now, ramp up Feb 2027 |
+| [4](#-phase-4-level-up) | Level up                        | After landing a role        |
+
+_Click a section below to expand or collapse its checklist._
 
 ---
 
@@ -38,7 +51,7 @@ _Updated weekly. Click a phase below to expand its checklist._
 **Dec 2026 – Feb 2027**
 
 <details open>
-<summary><b>🎓 Google Cybersecurity Certificate</b> (2 of 8)</summary>
+<summary><b>🎓 Google Cybersecurity Certificate</b> (2 of 8 complete)</summary>
 
 <br>
 
@@ -110,11 +123,9 @@ _Updated weekly. Click a phase below to expand its checklist._
 
 <br>
 
-| Done | Project              | What I'll build                                                                                         |
-| :--: | -------------------- | ------------------------------------------------------------------------------------------------------- |
-| [ ]  | **Log analysis**     | Forward Windows event logs and Linux auth logs into Security Onion or Splunk, then detect a failed-login brute force from Kali |
-| [ ]  | **Vulnerability scan** | Scan my own lab VMs with Nessus Essentials or OpenVAS, then write a report ranking findings by severity with fixes |
-| [ ]  | **Python script**    | Parse a log file and flag suspicious patterns (a game or mod log works as a first dataset)              |
+- [ ] **Log analysis:** forward Windows event logs and Linux auth logs into Security Onion or Splunk, then detect a failed-login brute force from Kali
+- [ ] **Vulnerability scan:** scan my own lab VMs with Nessus Essentials or OpenVAS, then write a report ranking findings by severity with fixes
+- [ ] **Python script:** parse a log file and flag suspicious patterns (a game or mod log works as a first dataset)
 
 </details>
 
@@ -142,7 +153,7 @@ _Updated weekly. Click a phase below to expand its checklist._
 
 - [ ] Resume built around projects, tools, and certs, with links to the repos
 - [ ] Spreadsheet of applications, contacts, and follow-ups
-- [ ] Prepare **5 interview stories**: a troubleshooting problem, a project, a mistake and what I learned, learning something fast, working with others
+- [ ] Prepare **5 interview stories:** a troubleshooting problem, a project, a mistake and what I learned, learning something fast, working with others
 
 </details>
 
@@ -151,11 +162,11 @@ _Updated weekly. Click a phase below to expand its checklist._
 
 <br>
 
-| Cadence     | Action                                                                                         |
-| ----------- | ---------------------------------------------------------------------------------------------- |
-| Weekly      | Connect with **5** SOC analysts or recruiters on LinkedIn with a short, specific message       |
-| Weekly      | Apply to **5** roles: SOC Analyst (Tier 1), Security Analyst, IT help desk, junior GRC, IT support with a security focus |
-| Monthly     | Attend **1** local event (OWASP NYC, BSides NYC, NYC security meetups) and talk to **2** people |
+| Cadence | Action                                                                                                                  |
+| :-----: | ----------------------------------------------------------------------------------------------------------------------- |
+| Weekly  | Connect with **5** SOC analysts or recruiters on LinkedIn with a short, specific message                                |
+| Weekly  | Apply to **5** roles: SOC Analyst (Tier 1), Security Analyst, IT help desk, junior GRC, IT support with a security focus |
+| Monthly | Attend **1** local event (OWASP NYC, BSides NYC, NYC security meetups) and talk to **2** people                          |
 
 </details>
 
