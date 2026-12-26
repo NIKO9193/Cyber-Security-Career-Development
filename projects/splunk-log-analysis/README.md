@@ -11,8 +11,9 @@ The goal is to collect logs from a Windows VM in Splunk, run a password-guessing
 - [x] Set Splunk to receive logs on port 9997 and start at boot
 - [x] Build the Windows 11 target VM
 - [x] Send Windows Security and Sysmon logs to Splunk
-- [ ] Attack the Windows VM from Kali with nmap and Hydra
-- [ ] Find the failed logins (event 4625), then build an alert and dashboard
+- [x] Attack the Windows VM from Kali with nmap and Hydra
+- [x] Find the failed logins (event 4625)
+- [ ] Build an alert and dashboard
 - [ ] Write up the findings
 
 ## Lab setup
@@ -99,6 +100,40 @@ index=main | stats count by host, source
 ```
 
 ![Security and Sysmon events from the Windows VM in Splunk](screenshots/07-windows-logs-in-splunk.png)
+
+### 6. The attack, from Kali
+
+With all three VMs on the host-only network, Kali is 192.168.56.103 and the Windows target is 192.168.56.102. I created a test user `labuser` on Windows, turned on Remote Desktop, and attacked only that lab machine.
+
+First, an nmap scan found Remote Desktop (port 3389) open:
+
+```bash
+nmap -Pn -sV 192.168.56.102
+```
+
+![nmap scan showing port 3389 open](screenshots/08-nmap-scan.png)
+
+Then a password-guessing attack with Hydra, using a short word list with the real password last so the failures come first:
+
+```bash
+hydra -l labuser -P pass.txt rdp://192.168.56.102
+```
+
+Hydra found the password:
+
+![Hydra reporting the cracked password](screenshots/09-hydra-crack.png)
+
+### 7. Finding the attack in Splunk
+
+Back as the analyst, I searched the Security log for failed logins (event 4625), grouped by source address and account:
+
+```
+index=* source="*WinEventLog:Security" EventCode=4625 | stats count by Source_Network_Address, Account_Name | sort -count
+```
+
+The failures all came from one address, 192.168.56.103 (Kali), against `labuser` — the signature of a brute-force attempt.
+
+![Failed logins from the Kali IP in Splunk](screenshots/10-detection-4625.png)
 
 ## Problems and fixes
 
