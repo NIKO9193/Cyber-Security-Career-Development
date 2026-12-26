@@ -94,7 +94,7 @@ _Click a section below to expand or collapse its checklist._
   - [x] Forward Windows Security and Sysmon logs
   - [x] Run the nmap + Hydra attack and find it in Splunk (event 4625)
   - [x] Build the alert and dashboard
-  - [ ] Publish the findings
+  - [x] Publish the findings
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
 - [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
 - [ ] Publish the first TryHackMe write-up
