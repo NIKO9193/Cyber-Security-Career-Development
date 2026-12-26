@@ -14,7 +14,7 @@ I built my technical skills by modding PC games. Troubleshooting load-order conf
 
 | Date | What | Link |
 | ---- | ---- | ---- |
-| Dec 25, 2026 | Splunk log analysis: server built, Windows target next | [Build log](projects/splunk-log-analysis/README.md) |
+| Dec 26, 2026 | Splunk log analysis: Windows and Sysmon logs flowing, Kali attack next | [Build log](projects/splunk-log-analysis/README.md) |
 
 ## 📈 Progress
 
