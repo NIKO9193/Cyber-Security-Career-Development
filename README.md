@@ -12,11 +12,9 @@ I built my technical skills by modding PC games. Troubleshooting load-order conf
 
 ## 🆕 Latest work
 
-_Nothing published yet. The first write-up goes here._
-
 | Date | What | Link |
 | ---- | ---- | ---- |
-| _TBD_ | _First TryHackMe or Wireshark write-up_ | _link_ |
+| Dec 25, 2026 | Splunk log analysis: server built, Windows target next | [Build log](projects/splunk-log-analysis/README.md) |
 
 ## 📈 Progress
 
@@ -39,13 +37,13 @@ log reading and analysis · troubleshooting corrupted files · resolving depende
 
 ## 📁 Projects
 
-Each project gets its own repo with a write-up and screenshots.
+Each project gets its own repo or folder with a write-up and screenshots.
 
 | Project                                    | What it shows                           | Status      |
 | ------------------------------------------ | --------------------------------------- | ----------- |
 | Home lab build                             | Virtualization, networking, isolation   | In progress |
 | Packet analysis write-up                   | Wireshark, how attacks look on the wire | Planned     |
-| Log analysis with Splunk or Security Onion | Detection, SIEM basics                  | Planned     |
+| [Log analysis with Splunk](projects/splunk-log-analysis/README.md) | Detection, SIEM basics | In progress |
 | Vulnerability scan and report              | Risk ranking, remediation writing       | Planned     |
 | Python log-parsing script                  | Scripting, automation                   | Planned     |
 
