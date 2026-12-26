@@ -10,7 +10,7 @@
 
 [← Back to README](README.md)
 
-_Last updated: Dec 25, 2026_
+_Last updated: Dec 26, 2026_
 
 </div>
 
@@ -20,7 +20,7 @@ _Last updated: Dec 25, 2026_
 > The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out. I update this file weekly.
 
 > [!TIP]
-> **Up next:** finish the Windows target VM and send its logs to Splunk, finish Course 3 of the Google certificate, and finish TryHackMe Pre-Security.
+> **Up next:** run the Kali attack and catch it in Splunk, finish Course 3 of the Google certificate, and finish TryHackMe Pre-Security.
 
 ## 📅 Timeline
 
@@ -88,10 +88,10 @@ _Click a section below to expand or collapse its checklist._
 - [ ] Build the home lab: `VirtualBox`, `Kali`, `Windows 11 VM`, `Ubuntu Server` on an isolated network
   - [x] Kali VM
   - [x] Ubuntu Server VM, running Splunk Enterprise
-  - [ ] Windows 11 target VM (in progress)
+  - [x] Windows 11 target VM
 - [ ] **Log analysis with Splunk** (in progress, moved up from Phase 2): forward Windows event logs to Splunk, then detect a failed-login brute force from Kali. See the [build log](projects/splunk-log-analysis/README.md)
   - [x] Install Splunk, set it to receive logs and start at boot
-  - [ ] Forward Windows Security and Sysmon logs
+  - [x] Forward Windows Security and Sysmon logs
   - [ ] Run the attack, then build a search, alert and dashboard to catch it
   - [ ] Publish the findings
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated

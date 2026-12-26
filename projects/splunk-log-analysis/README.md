@@ -9,8 +9,8 @@ The goal is to collect logs from a Windows VM in Splunk, run a password-guessing
 - [x] Build the Ubuntu Server VM
 - [x] Install Splunk Enterprise and open its web interface
 - [x] Set Splunk to receive logs on port 9997 and start at boot
-- [ ] Finish the Windows 11 target VM (installing)
-- [ ] Send Windows Security and Sysmon logs to Splunk
+- [x] Build the Windows 11 target VM
+- [x] Send Windows Security and Sysmon logs to Splunk
 - [ ] Attack the Windows VM from Kali with nmap and Hydra
 - [ ] Find the failed logins (event 4625), then build an alert and dashboard
 - [ ] Write up the findings
@@ -63,12 +63,50 @@ sudo /opt/splunk/bin/splunk enable boot-start -user splunk
 
 In the web interface, I turned on receiving on port 9997 for the Windows logs.
 
+### 4. Sysmon on the Windows VM
+
+I installed Sysmon 15.31 with the [SwiftOnSecurity configuration](https://github.com/SwiftOnSecurity/sysmon-config). Sysmon records more detail than the default Windows logs, such as the full command line of each new process.
+
+```powershell
+C:\Tools\Sysmon\Sysmon64.exe -accepteula -i C:\Tools\Sysmon\config.xml
+Get-Service Sysmon64
+```
+
+![Sysmon service running on the Windows VM](screenshots/06-sysmon-running.png)
+
+### 5. Windows logs in Splunk
+
+I installed the Splunk Universal Forwarder on the Windows VM and pointed it at the Ubuntu VM on port 9997. This `inputs.conf` chooses which logs it sends:
+
+```ini
+[WinEventLog://Security]
+disabled = 0
+index = main
+renderXml = false
+
+[WinEventLog://Microsoft-Windows-Sysmon/Operational]
+disabled = 0
+index = main
+renderXml = false
+```
+
+The forwarder runs as Local System, which is simple for a lab. A production machine should use an account with fewer permissions.
+
+To confirm the logs were arriving, I counted events by source. The first check found 19,673 Security events and 1,107 Sysmon events.
+
+```
+index=main | stats count by host, source
+```
+
+![Security and Sysmon events from the Windows VM in Splunk](screenshots/07-windows-logs-in-splunk.png)
+
 ## Problems and fixes
 
 | Problem | Fix |
 | --- | --- |
 | Typo in the server's hostname | Renamed it with `hostnamectl` |
 | Could not paste into the VM window | Connected over SSH from Windows Terminal |
+| Windows VM froze on a black screen after installing | Powered it off and started it again |
 | `http://ubuntu-splunk:8000` would not load (`DNS_PROBE_FINISHED_NXDOMAIN`) | My PC had no DNS record for that name, so I used the VM's IP address |
 
 ---
