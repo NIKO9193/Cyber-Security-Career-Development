@@ -1,8 +1,10 @@
 # Log analysis with Splunk
 
-**Status:** in progress · started Dec 25, 2026
+**Status:** complete · Dec 25-26, 2026
 
-The goal is to collect logs from a Windows VM in Splunk, run a password-guessing attack against that VM from Kali, and then find the attack in the logs.
+I built a small SOC lab, attacked a Windows machine over Remote Desktop, and then found that attack in the logs as an analyst would. Kali (192.168.56.103) ran a password-guessing attack against a test account on the Windows VM (192.168.56.102); in Splunk, the failed logins (event 4625) all traced back to the one Kali address, which is the signature of a brute-force attempt. I turned that into a scheduled alert and a dashboard.
+
+**Skills shown:** virtualization and network isolation, Sysmon, log forwarding, SPL searching, and turning raw events into a detection.
 
 ## Progress
 
@@ -13,8 +15,8 @@ The goal is to collect logs from a Windows VM in Splunk, run a password-guessing
 - [x] Send Windows Security and Sysmon logs to Splunk
 - [x] Attack the Windows VM from Kali with nmap and Hydra
 - [x] Find the failed logins (event 4625)
-- [ ] Build an alert and dashboard
-- [ ] Write up the findings
+- [x] Build an alert and dashboard
+- [x] Write up the findings
 
 ## Lab setup
 
@@ -134,6 +136,24 @@ index=* source="*WinEventLog:Security" EventCode=4625 | stats count by Source_Ne
 The failures all came from one address, 192.168.56.103 (Kali), against `labuser` — the signature of a brute-force attempt.
 
 ![Failed logins from the Kali IP in Splunk](screenshots/10-detection-4625.png)
+
+### 8. Alert and dashboard
+
+I saved the failed-login search as a scheduled alert that triggers when more than five failures appear in an hour, so Splunk flags this automatically next time.
+
+I also built a dashboard, **RDP Brute Force Monitor**, with three panels: failed logins over time, top source addresses, and the most-targeted accounts. The targeted-account panel uses a `rex` to pull the second account name from each 4625 event, which is the account the attacker aimed at:
+
+```
+index=* source="*WinEventLog:Security" EventCode=4625 | rex "Account Name:\\s+(?<target>\\S+)\\s" max_match=0 | eval acct=mvindex(target,1) | stats count by acct | sort -count
+```
+
+![RDP Brute Force Monitor dashboard](screenshots/11-dashboard.png)
+
+## What I learned
+
+- A brute-force attempt is easy to spot once logs are centralized: many failures from one source against one account, often followed by a single success.
+- Sysmon and the Windows Security log together give a full picture, process activity plus authentication.
+- Event 4625 carries two account-name fields, so a naive search can report the wrong user. Reading the raw event mattered.
 
 ## Problems and fixes
 

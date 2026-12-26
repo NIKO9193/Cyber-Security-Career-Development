@@ -14,7 +14,7 @@ I built my technical skills by modding PC games. Troubleshooting load-order conf
 
 | Date | What | Link |
 | ---- | ---- | ---- |
-| Dec 26, 2026 | Splunk log analysis: brute-force attack detected in Splunk, alert + dashboard next | [Build log](projects/splunk-log-analysis/README.md) |
+| Dec 26, 2026 | Finished the Splunk log-analysis project: attack detected, alert and dashboard built | [Build log](projects/splunk-log-analysis/README.md) |
 
 ## 📈 Progress
 
@@ -43,7 +43,7 @@ Each project gets its own repo or folder with a write-up and screenshots.
 | ------------------------------------------ | --------------------------------------- | ----------- |
 | Home lab build                             | Virtualization, networking, isolation   | In progress |
 | Packet analysis write-up                   | Wireshark, how attacks look on the wire | Planned     |
-| [Log analysis with Splunk](projects/splunk-log-analysis/README.md) | Detection, SIEM basics | In progress |
+| [Log analysis with Splunk](projects/splunk-log-analysis/README.md) | Detection, SIEM basics | Complete |
 | Vulnerability scan and report              | Risk ranking, remediation writing       | Planned     |
 | Python log-parsing script                  | Scripting, automation                   | Planned     |
 
