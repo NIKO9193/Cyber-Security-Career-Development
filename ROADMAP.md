@@ -20,7 +20,7 @@ _Last updated: Dec 26, 2026_
 > The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out. I update this file weekly.
 
 > [!TIP]
-> **Up next:** run the Kali attack and catch it in Splunk, finish Course 3 of the Google certificate, and finish TryHackMe Pre-Security.
+> **Up next:** build the Splunk alert and dashboard, finish Course 3 of the Google certificate, and finish TryHackMe Pre-Security.
 
 ## 📅 Timeline
 
@@ -92,7 +92,8 @@ _Click a section below to expand or collapse its checklist._
 - [ ] **Log analysis with Splunk** (in progress, moved up from Phase 2): forward Windows event logs to Splunk, then detect a failed-login brute force from Kali. See the [build log](projects/splunk-log-analysis/README.md)
   - [x] Install Splunk, set it to receive logs and start at boot
   - [x] Forward Windows Security and Sysmon logs
-  - [ ] Run the attack, then build a search, alert and dashboard to catch it
+  - [x] Run the nmap + Hydra attack and find it in Splunk (event 4625)
+  - [ ] Build the alert and dashboard
   - [ ] Publish the findings
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
 - [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
