@@ -148,6 +148,16 @@ Most results are normal Windows system activity. The last row is the one that ma
 
 ![Successful labuser login from the Kali IP in Splunk](screenshots/12-success-4624.png)
 
+The login happened at **8:05:10 AM Eastern on December 26, 2026**. Getting that time right took an extra step, because the same event showed two different times and neither was mine:
+
+| Where | Time shown | Time zone |
+| --- | --- | --- |
+| Event text, written by the Windows VM | 5:05:10 AM | Pacific (UTC-8) |
+| Splunk's Time column | 1:05:10 PM | UTC |
+| My local time | 8:05:10 AM | Eastern (UTC-5) |
+
+![The same login event showing two different times](screenshots/13-login-time.png)
+
 ### 8. Alert and dashboard
 
 I saved the failed-login search as a scheduled alert that triggers when more than five failures appear in an hour, so Splunk flags this automatically next time.
@@ -165,6 +175,7 @@ index=* source="*WinEventLog:Security" EventCode=4625 | rex "Account Name:\\s+(?
 - A brute-force attempt is easy to spot once logs are centralized: many failures from one source against one account, often followed by a single success.
 - Sysmon and the Windows Security log together give a full picture, process activity plus authentication.
 - Event 4625 carries two account-name fields, so a naive search can report the wrong user. Reading the raw event mattered.
+- Check time zones before building a timeline. The Windows VM was on Pacific time and Splunk displayed UTC, so a search for the attack in my local time would have covered the wrong hours.
 
 ## Problems and fixes
 
@@ -174,6 +185,7 @@ index=* source="*WinEventLog:Security" EventCode=4625 | rex "Account Name:\\s+(?
 | Could not paste into the VM window | Connected over SSH from Windows Terminal |
 | Windows VM froze on a black screen after installing | Powered it off and started it again |
 | `http://ubuntu-splunk:8000` would not load (`DNS_PROBE_FINISHED_NXDOMAIN`) | My PC had no DNS record for that name, so I used the VM's IP address |
+| The same event showed two different times | The Windows VM was on Pacific time and Splunk displayed UTC, so I converted both to Eastern |
 
 ---
 
