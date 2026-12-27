@@ -15,6 +15,7 @@ I built a small SOC lab, attacked a Windows machine over Remote Desktop, and the
 - [x] Send Windows Security and Sysmon logs to Splunk
 - [x] Attack the Windows VM from Kali with nmap and Hydra
 - [x] Find the failed logins (event 4625)
+- [x] Confirm the successful login from Kali (event 4624)
 - [x] Build an alert and dashboard
 - [x] Write up the findings
 
@@ -136,6 +137,16 @@ index=* source="*WinEventLog:Security" EventCode=4625 | stats count by Source_Ne
 The failures all came from one address, 192.168.56.103 (Kali), against `labuser` — the signature of a brute-force attempt.
 
 ![Failed logins from the Kali IP in Splunk](screenshots/10-detection-4625.png)
+
+Next I checked whether the attacker got in, by searching for successful logins (event 4624):
+
+```
+index=* source="*WinEventLog:Security" EventCode=4624 | stats count by Source_Network_Address, Account_Name, Logon_Type | sort -count
+```
+
+Most results are normal Windows system activity. The last row is the one that matters: one successful login to `labuser` from 192.168.56.103 (Kali), with logon type 3, which means it came over the network. Failed logins and then a success from the same address show that the password was guessed and the account was compromised.
+
+![Successful labuser login from the Kali IP in Splunk](screenshots/12-success-4624.png)
 
 ### 8. Alert and dashboard
 
