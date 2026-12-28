@@ -10,7 +10,7 @@
 
 [← Back to README](README.md)
 
-_Last updated: Dec 26, 2026_
+_Last updated: Dec 28, 2026_
 
 </div>
 
@@ -95,6 +95,7 @@ _Click a section below to expand or collapse its checklist._
   - [x] Run the nmap + Hydra attack and find it in Splunk (event 4625)
   - [x] Build the alert and dashboard
   - [x] Publish the findings
+- [x] **Infrastructure monitoring with Zabbix:** built a Zabbix server, connected the Splunk and Windows VMs, and tested an alert with a planned outage. See the [build log](projects/zabbix-monitoring/README.md)
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
 - [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
 - [ ] Publish the first TryHackMe write-up
