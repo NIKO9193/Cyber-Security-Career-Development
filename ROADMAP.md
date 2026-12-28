@@ -214,5 +214,6 @@ _Click a section below to expand or collapse its checklist._
 - [ ] One cloud platform's security basics (AWS or Azure)
 - [ ] Long-term: **CISSP** (about 5 years of experience required)
 - [ ] Optional: **OSCP** if I move toward offensive security
+- [ ] **AI security basics:** the OWASP Top 10 for LLMs (how AI apps get attacked, like prompt injection) and MITRE ATLAS (ATT&CK for AI systems)
 
 </details>
