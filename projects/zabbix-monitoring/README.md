@@ -2,7 +2,7 @@
 
 **Status:** complete · Dec 27-28, 2026
 
-I built a Zabbix server to monitor the virtual machines in my home lab, then caused an outage on purpose to test it. Zabbix noticed the problem, raised an alert, and recorded the recovery after I fixed it.
+I built a Zabbix server to monitor the virtual machines in my home lab, then caused an outage on purpose to test it. Zabbix noticed the problem, raised an alert, emailed me, and recorded the recovery after I fixed it.
 
 **Skills shown:** Linux server setup, monitoring agents on Linux and Windows, alert testing, and troubleshooting.
 
@@ -82,6 +82,24 @@ sudo systemctl start zabbix-agent2
 ```
 
 ![The same problem with its recovery time](screenshots/05-recovered.png)
+
+## Email alerts
+
+An alert only helps if someone sees it, so I set Zabbix up to email me:
+
+1. Created a Google app password just for Zabbix, so my real password isn't stored on the server.
+2. Added it to Zabbix's Gmail media type and sent a test message.
+3. Added my email address to the admin user and turned on the "Report problems to Zabbix administrators" action.
+
+Then I ran the outage test again. The problem started at 12:40:31 AM, and the email arrived within the same minute.
+
+![Email: Zabbix agent is not available on Ubuntu-Splunk](screenshots/06-problem-email.png)
+
+After I started the agent again, a second email confirmed the recovery at 12:43:31 AM, 3 minutes after the alert.
+
+![Email: problem resolved in 3 minutes](screenshots/07-resolved-email.png)
+
+This has one gap: Zabbix can only send email while its own server is running. If that VM goes down, nothing alerts me.
 
 ## What I learned
 
