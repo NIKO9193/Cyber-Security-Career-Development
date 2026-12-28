@@ -47,8 +47,6 @@ Each project gets its own repo or folder with a write-up and screenshots.
 | Vulnerability scan and report              | Risk ranking, remediation writing       | Planned     |
 | Python log-parsing script                  | Scripting, automation                   | Planned     |
 
-**Also in this repo:** [Controls and compliance checklist](controls-and-compliance-checklist.pdf): [one line on what this is and where it came from, e.g. an exercise from the Google Cybersecurity Certificate]
-
 ## 📫 Find me around the web
 
 - [LinkedIn](https://www.linkedin.com/in/nickolas-vastardis/)
