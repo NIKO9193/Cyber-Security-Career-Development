@@ -96,6 +96,7 @@ _Click a section below to expand or collapse its checklist._
   - [x] Build the alert and dashboard
   - [x] Publish the findings
 - [x] **Infrastructure monitoring with Zabbix:** built a Zabbix server, connected the Splunk and Windows VMs, and tested an alert with a planned outage. See the [build log](projects/zabbix-monitoring/README.md)
+- [x] **Vulnerability assessment with Nessus** (done, moved up from Phase 2): scanned a vulnerable host with Nessus Essentials, triaged 69 findings by severity and exploitability, and wrote a prioritized remediation report. See the [build log](projects/nessus-vulnerability-assessment/README.md)
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
 - [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
 - [ ] Publish the first TryHackMe write-up
@@ -136,7 +137,7 @@ _Click a section below to expand or collapse its checklist._
 <br>
 
 - [ ] **Log analysis, part 2:** add Linux auth logs to the Splunk lab from Phase 1
-- [ ] **Vulnerability scan:** scan my own lab VMs with Nessus Essentials or OpenVAS, then write a report ranking findings by severity with fixes
+- [x] **Vulnerability scan** (done, moved up to Phase 1): scanned a vulnerable host with Nessus Essentials and wrote a report ranking findings by severity with fixes. See the [build log](projects/nessus-vulnerability-assessment/README.md)
 - [ ] **Python script:** parse a log file and flag suspicious patterns (a game or mod log works as a first dataset)
 - [ ] **Network segmentation:** separate the lab from the main network with a managed switch and an `OPNsense` firewall
 - [ ] **Intrusion detection:** run it on the firewall's lab network, tune the alerts, then switch to blocking
