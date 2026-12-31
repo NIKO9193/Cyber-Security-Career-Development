@@ -97,6 +97,7 @@ _Click a section below to expand or collapse its checklist._
   - [x] Publish the findings
 - [x] **Infrastructure monitoring with Zabbix:** built a Zabbix server, connected the Splunk and Windows VMs, and tested an alert with a planned outage. See the [build log](projects/zabbix-monitoring/README.md)
 - [x] **Vulnerability assessment with Nessus** (done, moved up from Phase 2): scanned a vulnerable host with Nessus Essentials, triaged 69 findings by severity and exploitability, and wrote a prioritized remediation report. See the [build log](projects/nessus-vulnerability-assessment/README.md)
+- [x] **Detection and response in Splunk** (done): forwarded Metasploitable's logs to Splunk, ran a telnet brute force from Kali against a scanned service, and built a detection search, scheduled alert, and monitoring dashboard. Closes the loop from the Nessus scan to detection. See the [build log](projects/splunk-detection-response/README.md)
 - [ ] Home lab write-up: network diagram, what's running, how it's isolated
 - [ ] Packet analysis write-up: capture traffic in Wireshark and document one attack (port scan or ARP spoofing) and how it appears on the wire
 - [ ] Publish the first TryHackMe write-up
