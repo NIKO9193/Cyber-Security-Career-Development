@@ -10,7 +10,7 @@
 
 [← Back to README](README.md)
 
-_Last updated: Dec 28, 2026_
+_Last updated: Jan 1, 2027_
 
 </div>
 
@@ -20,7 +20,7 @@ _Last updated: Dec 28, 2026_
 > The home lab write-up and the first project sit in Phase 1 on purpose, so something visible is live before the first applications go out. I update this file weekly.
 
 > [!TIP]
-> **Up next:** write up the home lab, finish Course 3 of the Google certificate, and finish TryHackMe Pre-Security.
+> **Up next:** write up the home lab, finish Course 4 of the Google certificate, and finish TryHackMe Pre-Security.
 
 ## 📅 Timeline
 
@@ -53,13 +53,13 @@ _Click a section below to expand or collapse its checklist._
 **Dec 2026 – Feb 2027**
 
 <details open>
-<summary><b>🎓 Google Cybersecurity Certificate</b> (2 of 8 complete)</summary>
+<summary><b>🎓 Google Cybersecurity Certificate</b> (3 of 8 complete)</summary>
 
 <br>
 
 - [x] **Course 1:** Foundations of Cybersecurity
 - [x] **Course 2:** Play It Safe: Manage Security Risks
-- [ ] **Course 3:** Connect and Protect: Networks and Network Security
+- [x] **Course 3:** Connect and Protect: Networks and Network Security
 - [ ] **Course 4:** Tools of the Trade: Linux and SQL
 - [ ] **Course 5:** Assets, Threats, and Vulnerabilities
 - [ ] **Course 6:** Sound the Alarm: Detection and Response
