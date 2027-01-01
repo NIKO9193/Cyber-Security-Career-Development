@@ -125,7 +125,7 @@ _Click a section below to expand or collapse its checklist._
 
 <br>
 
-- [ ] Study for **CompTIA Security+ (SY0-701)** with Professor Messer's free course plus practice exams
+- [ ] Study for **CompTIA Security+ (SY0-801)** with Professor Messer's free course plus practice exams
 - [ ] Score **85%+** on three different practice exams before booking
 - [ ] **Pass Security+**
 - [ ] Splunk Core Certified User
