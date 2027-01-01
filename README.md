@@ -23,7 +23,7 @@ I built my technical skills by modding PC games. Troubleshooting load-order conf
 
 | Area                                 | Status                                                  |
 | ------------------------------------ | ------------------------------------------------------- |
-| Google Cybersecurity Certificate     | 2 of 8 courses complete (Foundations, Manage Security Risks) |
+| Google Cybersecurity Certificate     | 3 of 8 courses complete (Foundations, Manage Security Risks, Networks and Network Security) |
 | TryHackMe                            | Pre-Security in progress                                |
 | Home lab (Kali, Windows, Ubuntu VMs) | Setting up                                              |
 | Networking fundamentals              | Learning                                                |
